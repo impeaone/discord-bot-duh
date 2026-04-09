@@ -2,7 +2,7 @@ package migraiton
 
 import (
 	"database/sql"
-	"embed"
+	embed "embed"
 	"errors"
 	"fmt"
 	"github.com/golang-migrate/migrate/v4"
