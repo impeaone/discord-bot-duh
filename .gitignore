@@ -1,0 +1,5 @@
+.idea/
+config.yaml
+*.db
+*.log
+system_prompt.txt
